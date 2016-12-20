@@ -12,4 +12,6 @@ make shell<br>
 
 * Outside Docker:<br>
 cd ..<br>
-sudo ./mkdisk.bash ntnu-rpi/asv-jetyak.bash <USD_BLOCK_DEV><br>
+sudo ./mkdisk.bash ntnu-rpi/asv-jetyak.bash SD_BLOCK_DEV <br>
+
+SD_BLOCK_DEV = mmcblk0, sdb etc.
